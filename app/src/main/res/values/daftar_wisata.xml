@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="nama_wisata">
+        <item>WADUK DARMA</item>
+        <item>SITU CICEREM</item>
+        <item>PALUTUNGAN</item>
+        <item>WOODLAND</item>
+        <item>CIBULAN</item>
+        <item>WISATA CIBUNTU</item>
+        <item>ZAM - ZAM POOL</item>
+        <item>J&amp;J</item>
+        <item>GRAGE SANGKAN</item>
+        <item>SIDELAND</item>
+    </string-array>
+
+    <string-array name="deskripsi_singkat_wisata">
+        <item>Objek wisata danau tenang dengan latar perbukitan hijau.</item>
+        <item>Telaga Biru dengan air jernih yang sangat memikat.</item>
+        <item>Destinasi wisata alam sejuk di kaki Gunung Ciremai.</item>
+        <item>Wisata hutan pinus dengan berbagai wahana rekreasi.</item>
+        <item>Pemandian air dingin dengan ikan dewa yang legendaris.</item>
+        <item>Desa wisata asri dengan pemandangan alam dan budaya lokal.</item>
+        <item>Kolam renang luas dengan pemandangan pegunungan.</item>
+        <item>Taman rekreasi keluarga dengan ikon pesawat terbang.</item>
+        <item>Resor kesehatan dengan pemandian air panas alami.</item>
+        <item>Kolam renang unik di tengah sawah dengan perosotan panjang.</item>
+    </string-array>
+
+    <array name="gambar_wisata">
+        <item>@drawable/waduk_darma</item>
+        <item>@drawable/situ_cicerem</item>
+        <item>@drawable/palutungan</item>
+        <item>@drawable/woodland</item>
+        <item>@drawable/cibulan</item>
+        <item>@drawable/cibuntu</item>
+        <item>@drawable/zamzam</item>
+        <item>@drawable/jandj</item>
+        <item>@drawable/grage</item>
+        <item>@drawable/sideland</item>
+    </array>
+
+    <array name="deskripsi_lengkap_wisata">
+        <item>@string/desc_lengkap_waduk_darma</item>
+        <item>@string/desc_lengkap_situ_cicerem</item>
+        <item>@string/desc_lengkap_palutungan</item>
+        <item>@string/desc_lengkap_woodland</item>
+        <item>@string/desc_lengkap_cibulan</item>
+        <item>@string/desc_lengkap_cibuntu</item>
+        <item>@string/desc_lengkap_zamzam</item>
+        <item>@string/desc_lengkap_jandj</item>
+        <item>@string/desc_lengkap_grage</item>
+        <item>@string/desc_lengkap_sideland</item>
+    </array>
+</resources>
